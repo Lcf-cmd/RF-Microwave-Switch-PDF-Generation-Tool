@@ -1,25 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/7f3d3183-128b-4a86-9851-bde1cf586d04
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-
-
 
 # RF Microwave Switch PDF Generation Tool
 A professional tool designed to extract data from raw RF microwave switch PDF datasheets, apply standardized naming conventions, and generate customized, industry-compliant PDF documents for individual product variants.
@@ -92,6 +70,20 @@ The product ID follows a strict, human-readable format:
    - Verify extracted data accuracy (RF tables, frequency inheritance)
    - Check naming convention compliance
    - Confirm PDF layout and branding consistency
+
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
+
+
 
 ## Known Improvements & Fixes
 ### Resolved Issues
