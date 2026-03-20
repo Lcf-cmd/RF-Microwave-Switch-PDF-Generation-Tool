@@ -59,18 +59,6 @@ The product ID follows a strict, human-readable format:
 - Detailed console error reporting (F12 for debugging)
 - Duplicate prevention for interface/mounting combinations
 
-## Usage Instructions
-1. **Upload Brand Assets**: Add logo.png, top.png, and bottom.png for consistent header/footer branding
-2. **Upload Raw PDF**: Select the technical manual PDF (e.g., "High Reliability RF Microwave Switching Technical Manual 2025V1")
-3. **Process PDF**:
-   - The tool will extract RF specifications, mechanical outlines, and product metadata
-   - It automatically identifies product variants (frequency/connector/interface/mounting combinations)
-   - Generates individual PDFs for each variant following the naming convention
-4. **Review Output**:
-   - Verify extracted data accuracy (RF tables, frequency inheritance)
-   - Check naming convention compliance
-   - Confirm PDF layout and branding consistency
-
 
 ## Run Locally
 
@@ -82,6 +70,19 @@ The product ID follows a strict, human-readable format:
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+   
+
+## Usage Instructions
+1. **Upload Brand Assets**: Add logo.png, top.png, and bottom.png for consistent header/footer branding
+2. **Upload Raw PDF**: Select the technical manual PDF (e.g., "High Reliability RF Microwave Switching Technical Manual 2025V1")
+3. **Process PDF**:
+   - The tool will extract RF specifications, mechanical outlines, and product metadata
+   - It automatically identifies product variants (frequency/connector/interface/mounting combinations)
+   - Generates individual PDFs for each variant following the naming convention
+4. **Review Output**:
+   - Verify extracted data accuracy (RF tables, frequency inheritance)
+   - Check naming convention compliance
+   - Confirm PDF layout and branding consistency
 
 
 
